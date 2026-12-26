@@ -1,0 +1,5 @@
+# Raiwa GameZ - authorised ad sellers
+# Google AdMob, Android apps
+google.com, pub-5145954738121439, DIRECT, f08c47fec0942fa0
+# Google AdMob, iPhone apps
+google.com, pub-2225687930912612, DIRECT, f08c47fec0942fa0
